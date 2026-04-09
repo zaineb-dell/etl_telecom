@@ -1,0 +1,374 @@
+2026-04-09 22:09:32,716 [INFO] =================================================================
+2026-04-09 22:09:32,716 [INFO] ETL TÉLÉCOM v4.2 — RAW + DETAIL + AGG + DW  (architecture modulaire)
+2026-04-09 22:09:32,717 [INFO] =================================================================
+2026-04-09 22:09:33,013 [INFO] ✓ Connecté Oracle 21.3.0.0.0
+2026-04-09 22:09:33,021 [INFO]   Table existe : DW_TELECOM.RAW_MMG
+2026-04-09 22:09:33,022 [INFO]   Table existe : DW_TELECOM.RAW_OCC
+2026-04-09 22:09:33,023 [INFO]   Table existe : DW_TELECOM.DETAIL_MMG
+2026-04-09 22:09:33,023 [INFO]   Table existe : DW_TELECOM.DETAIL_OCC
+2026-04-09 22:09:33,026 [INFO]   Table existe : DW_TELECOM.AGG_MMG
+2026-04-09 22:09:33,026 [INFO]   Table existe : DW_TELECOM.AGG_OCC
+2026-04-09 22:09:33,027 [INFO]   Table existe : DW_TELECOM.DIM_TEMPS
+2026-04-09 22:09:33,028 [INFO]   Table existe : DW_TELECOM.DIM_ABONNE
+2026-04-09 22:09:33,028 [INFO]   Table existe : DW_TELECOM.DIM_SERVICE
+2026-04-09 22:09:33,029 [INFO]   Table existe : DW_TELECOM.DIM_FOURNISSEUR
+2026-04-09 22:09:33,029 [INFO]   Table existe : DW_TELECOM.FACT_REVENUS
+2026-04-09 22:09:33,042 [INFO]   Table existe : DW_TELECOM.ETL_LOG
+2026-04-09 22:09:33,077 [INFO]   Infrastructure complète prête.
+2026-04-09 22:09:33,078 [INFO] [REMOTE] FTP_ENABLED=false — téléchargement désactivé.
+2026-04-09 22:09:33,080 [WARNING] Aucun fichier à traiter dans INPUT_DIR.
+2026-04-09 22:12:37,557 [INFO] =================================================================
+2026-04-09 22:12:37,557 [INFO] ETL TÉLÉCOM v4.2 — RAW + DETAIL + AGG + DW  (architecture modulaire)
+2026-04-09 22:12:37,558 [INFO] =================================================================
+2026-04-09 22:12:37,771 [INFO] ✓ Connecté Oracle 21.3.0.0.0
+2026-04-09 22:12:37,777 [INFO]   Table existe : DW_TELECOM.RAW_MMG
+2026-04-09 22:12:37,777 [INFO]   Table existe : DW_TELECOM.RAW_OCC
+2026-04-09 22:12:37,778 [INFO]   Table existe : DW_TELECOM.DETAIL_MMG
+2026-04-09 22:12:37,779 [INFO]   Table existe : DW_TELECOM.DETAIL_OCC
+2026-04-09 22:12:37,779 [INFO]   Table existe : DW_TELECOM.AGG_MMG
+2026-04-09 22:12:37,779 [INFO]   Table existe : DW_TELECOM.AGG_OCC
+2026-04-09 22:12:37,780 [INFO]   Table existe : DW_TELECOM.DIM_TEMPS
+2026-04-09 22:12:37,780 [INFO]   Table existe : DW_TELECOM.DIM_ABONNE
+2026-04-09 22:12:37,781 [INFO]   Table existe : DW_TELECOM.DIM_SERVICE
+2026-04-09 22:12:37,781 [INFO]   Table existe : DW_TELECOM.DIM_FOURNISSEUR
+2026-04-09 22:12:37,781 [INFO]   Table existe : DW_TELECOM.FACT_REVENUS
+2026-04-09 22:12:37,782 [INFO]   Table existe : DW_TELECOM.ETL_LOG
+2026-04-09 22:12:37,798 [INFO]   Infrastructure complète prête.
+2026-04-09 22:12:37,798 [INFO] [REMOTE] FTP_ENABLED=false — téléchargement désactivé.
+2026-04-09 22:12:37,799 [INFO] Extraction : a3c546d7-a700-4924-9e07-b8e27da8c12c.csv
+2026-04-09 22:12:37,995 [INFO]   11,848 lignes lues — 65 colonnes
+2026-04-09 22:12:38,006 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:12:38,006 [INFO]   [a3c546d7-a700-4924-9e07-b8e27da8c12c.csv] type=OCC  lignes brutes=11,848
+2026-04-09 22:12:38,007 [INFO]   → Niveau 1 : RAW_OCC
+2026-04-09 22:12:38,124 [INFO]     -> 5000/11848 lignes
+2026-04-09 22:12:38,253 [INFO]     -> 10000/11848 lignes
+2026-04-09 22:12:38,306 [INFO]     -> 11848/11848 lignes
+2026-04-09 22:12:38,307 [INFO]   RAW_OCC : 11,848 lignes insérées
+2026-04-09 22:12:38,310 [INFO]   → Niveau 2 : DETAIL_OCC
+2026-04-09 22:12:38,339 [INFO]   [OCC-1] Drop colonnes vides : 65 → 47 col
+2026-04-09 22:12:38,389 [INFO]   [OCC-3] Doublons : 0 retirés
+2026-04-09 22:12:38,620 [INFO]   [OCC-6] Sessions reconstituées : 11,775 CDR → 11,775 sessions
+2026-04-09 22:12:38,643 [INFO]   [OCC-8] TEST_FLAG exclus : 733 retirées
+2026-04-09 22:12:38,644 [INFO]   [OCC] Après transformation : 11,042 lignes
+2026-04-09 22:12:39,498 [INFO]     -> 5000/11042 lignes
+2026-04-09 22:12:39,592 [INFO]     -> 10000/11042 lignes
+2026-04-09 22:12:39,629 [INFO]     -> 11042/11042 lignes
+2026-04-09 22:12:39,632 [INFO]   DETAIL_OCC : 11,042 lignes insérées
+2026-04-09 22:12:39,636 [INFO]   → Niveau 3 : AGG_OCC
+2026-04-09 22:12:40,520 [INFO]     -> 5000/10082 lignes
+2026-04-09 22:12:41,728 [INFO]     -> 10000/10082 lignes
+2026-04-09 22:12:41,755 [INFO]     -> 10082/10082 lignes
+2026-04-09 22:12:41,757 [INFO]   AGG_OCC : 10,082 lignes MERGE
+2026-04-09 22:12:41,762 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:12:41,771 [INFO]     -> 1/1 lignes
+2026-04-09 22:12:41,772 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:12:42,378 [INFO]     -> 5000/8709 lignes
+2026-04-09 22:12:42,704 [INFO]     -> 8709/8709 lignes
+2026-04-09 22:12:43,126 [INFO]   DIM_ABONNE  : 8,709 abonnés
+2026-04-09 22:12:43,152 [INFO]     -> 9/9 lignes
+2026-04-09 22:12:43,154 [INFO]   DIM_SERVICE : 81
+2026-04-09 22:12:43,167 [INFO]     -> 9/9 lignes
+2026-04-09 22:12:44,076 [INFO]     -> 4496/4496 lignes
+2026-04-09 22:12:44,080 [INFO]   FACT_REVENUS [OCC] : 4,496 lignes MERGE
+2026-04-09 22:12:44,082 [INFO]   [a3c546d7-a700-4924-9e07-b8e27da8c12c.csv] ✓ TERMINÉ — RAW:11,848 | DETAIL:11,042 | AGG:10,082 | FACT:4,496
+2026-04-09 22:12:44,089 [INFO]   Archivé : 20260409_221244_a3c546d7-a700-4924-9e07-b8e27da8c12c.csv
+2026-04-09 22:12:44,089 [INFO] Extraction : a5566a0e-7b52-462f-b3bb-a0c54fb329a1.csv
+2026-04-09 22:12:44,312 [INFO]   11,905 lignes lues — 65 colonnes
+2026-04-09 22:12:44,317 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:12:44,317 [INFO]   [a5566a0e-7b52-462f-b3bb-a0c54fb329a1.csv] type=OCC  lignes brutes=11,905
+2026-04-09 22:12:44,318 [INFO]   → Niveau 1 : RAW_OCC
+2026-04-09 22:12:44,417 [INFO]     -> 5000/11905 lignes
+2026-04-09 22:12:44,507 [INFO]     -> 10000/11905 lignes
+2026-04-09 22:12:44,555 [INFO]     -> 11905/11905 lignes
+2026-04-09 22:12:44,558 [INFO]   RAW_OCC : 11,905 lignes insérées
+2026-04-09 22:12:44,562 [INFO]   → Niveau 2 : DETAIL_OCC
+2026-04-09 22:12:44,588 [INFO]   [OCC-1] Drop colonnes vides : 65 → 46 col
+2026-04-09 22:12:44,661 [INFO]   [OCC-3] Doublons : 0 retirés
+2026-04-09 22:12:44,863 [INFO]   [OCC-6] Sessions reconstituées : 11,905 CDR → 11,905 sessions
+2026-04-09 22:12:44,884 [INFO]   [OCC-8] TEST_FLAG exclus : 1,226 retirées
+2026-04-09 22:12:44,886 [INFO]   [OCC] Après transformation : 10,679 lignes
+2026-04-09 22:12:45,699 [INFO]     -> 5000/10679 lignes
+2026-04-09 22:12:45,799 [INFO]     -> 10000/10679 lignes
+2026-04-09 22:12:45,829 [INFO]     -> 10679/10679 lignes
+2026-04-09 22:12:45,831 [INFO]   DETAIL_OCC : 10,679 lignes insérées
+2026-04-09 22:12:45,836 [INFO]   → Niveau 3 : AGG_OCC
+2026-04-09 22:12:46,150 [INFO]     -> 5000/10573 lignes
+2026-04-09 22:12:46,540 [INFO]     -> 10000/10573 lignes
+2026-04-09 22:12:46,590 [INFO]     -> 10573/10573 lignes
+2026-04-09 22:12:46,592 [INFO]   AGG_OCC : 10,573 lignes MERGE
+2026-04-09 22:12:46,597 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:12:46,605 [INFO]     -> 1/1 lignes
+2026-04-09 22:12:46,607 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:12:46,904 [INFO]     -> 5000/10198 lignes
+2026-04-09 22:12:47,173 [INFO]     -> 10000/10198 lignes
+2026-04-09 22:12:47,185 [INFO]     -> 10198/10198 lignes
+2026-04-09 22:12:47,437 [INFO]   DIM_ABONNE  : 10,198 abonnés
+2026-04-09 22:12:47,445 [INFO]     -> 1/1 lignes
+2026-04-09 22:12:47,446 [INFO]   DIM_SERVICE : 81
+2026-04-09 22:12:47,451 [INFO]     -> 1/1 lignes
+2026-04-09 22:12:47,748 [INFO]     -> 5000/9559 lignes
+2026-04-09 22:12:47,933 [INFO]     -> 9559/9559 lignes
+2026-04-09 22:12:47,936 [INFO]   FACT_REVENUS [OCC] : 9,559 lignes MERGE
+2026-04-09 22:12:47,939 [INFO]   [a5566a0e-7b52-462f-b3bb-a0c54fb329a1.csv] ✓ TERMINÉ — RAW:11,905 | DETAIL:10,679 | AGG:10,573 | FACT:9,559
+2026-04-09 22:12:47,945 [INFO]   Archivé : 20260409_221247_a5566a0e-7b52-462f-b3bb-a0c54fb329a1.csv
+2026-04-09 22:12:47,945 [INFO] Extraction : a634e854-658c-473f-9bd6-992734adb82b.csv
+2026-04-09 22:12:48,031 [INFO]   4,491 lignes lues — 65 colonnes
+2026-04-09 22:12:48,035 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:12:48,035 [INFO]   [a634e854-658c-473f-9bd6-992734adb82b.csv] type=OCC  lignes brutes=4,491
+2026-04-09 22:12:48,036 [INFO]   → Niveau 1 : RAW_OCC
+2026-04-09 22:12:48,088 [INFO]     -> 4491/4491 lignes
+2026-04-09 22:12:48,089 [INFO]   RAW_OCC : 4,491 lignes insérées
+2026-04-09 22:12:48,092 [INFO]   → Niveau 2 : DETAIL_OCC
+2026-04-09 22:12:48,102 [INFO]   [OCC-1] Drop colonnes vides : 65 → 47 col
+2026-04-09 22:12:48,131 [INFO]   [OCC-3] Doublons : 0 retirés
+2026-04-09 22:12:48,215 [INFO]   [OCC-6] Sessions reconstituées : 4,431 CDR → 4,431 sessions
+2026-04-09 22:12:48,222 [INFO]   [OCC-8] TEST_FLAG exclus : 234 retirées
+2026-04-09 22:12:48,222 [INFO]   [OCC] Après transformation : 4,197 lignes
+2026-04-09 22:12:48,565 [INFO]     -> 4197/4197 lignes
+2026-04-09 22:12:48,566 [INFO]   DETAIL_OCC : 4,197 lignes insérées
+2026-04-09 22:12:48,570 [INFO]   → Niveau 3 : AGG_OCC
+2026-04-09 22:12:48,750 [INFO]     -> 3931/3931 lignes
+2026-04-09 22:12:48,753 [INFO]   AGG_OCC : 3,931 lignes MERGE
+2026-04-09 22:12:48,756 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:12:48,761 [INFO]     -> 1/1 lignes
+2026-04-09 22:12:48,761 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:12:48,939 [INFO]     -> 3277/3277 lignes
+2026-04-09 22:12:49,259 [INFO]   DIM_ABONNE  : 3,277 abonnés
+2026-04-09 22:12:49,265 [INFO]     -> 7/7 lignes
+2026-04-09 22:12:49,266 [INFO]   DIM_SERVICE : 81
+2026-04-09 22:12:49,272 [INFO]     -> 7/7 lignes
+2026-04-09 22:12:49,466 [INFO]     -> 1958/1958 lignes
+2026-04-09 22:12:49,468 [INFO]   FACT_REVENUS [OCC] : 1,958 lignes MERGE
+2026-04-09 22:12:49,470 [INFO]   [a634e854-658c-473f-9bd6-992734adb82b.csv] ✓ TERMINÉ — RAW:4,491 | DETAIL:4,197 | AGG:3,931 | FACT:1,958
+2026-04-09 22:12:49,472 [INFO]   Archivé : 20260409_221249_a634e854-658c-473f-9bd6-992734adb82b.csv
+2026-04-09 22:12:49,473 [INFO] Extraction : a79a045b-162a-4ec6-9723-30bec181cddf.csv
+2026-04-09 22:12:50,521 [INFO]   61,459 lignes lues — 65 colonnes
+2026-04-09 22:12:50,534 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:12:50,534 [INFO]   [a79a045b-162a-4ec6-9723-30bec181cddf.csv] type=OCC  lignes brutes=61,459
+2026-04-09 22:12:50,535 [INFO]   → Niveau 1 : RAW_OCC
+2026-04-09 22:12:50,847 [INFO]     -> 5000/61459 lignes
+2026-04-09 22:12:51,045 [INFO]     -> 10000/61459 lignes
+2026-04-09 22:12:51,154 [INFO]     -> 15000/61459 lignes
+2026-04-09 22:12:51,276 [INFO]     -> 20000/61459 lignes
+2026-04-09 22:12:51,385 [INFO]     -> 25000/61459 lignes
+2026-04-09 22:12:51,502 [INFO]     -> 30000/61459 lignes
+2026-04-09 22:12:51,619 [INFO]     -> 35000/61459 lignes
+2026-04-09 22:12:51,740 [INFO]     -> 40000/61459 lignes
+2026-04-09 22:12:51,863 [INFO]     -> 45000/61459 lignes
+2026-04-09 22:12:52,008 [INFO]     -> 50000/61459 lignes
+2026-04-09 22:12:52,158 [INFO]     -> 55000/61459 lignes
+2026-04-09 22:12:52,301 [INFO]     -> 60000/61459 lignes
+2026-04-09 22:12:52,337 [INFO]     -> 61459/61459 lignes
+2026-04-09 22:12:52,338 [INFO]   RAW_OCC : 61,459 lignes insérées
+2026-04-09 22:12:52,348 [INFO]   → Niveau 2 : DETAIL_OCC
+2026-04-09 22:12:52,468 [INFO]   [OCC-1] Drop colonnes vides : 65 → 47 col
+2026-04-09 22:12:52,638 [INFO]   [OCC-3] Doublons : 0 retirés
+2026-04-09 22:12:53,698 [INFO]   [OCC-6] Sessions reconstituées : 61,224 CDR → 61,224 sessions
+2026-04-09 22:12:53,808 [INFO]   [OCC-8] TEST_FLAG exclus : 4,358 retirées
+2026-04-09 22:12:53,808 [INFO]   [OCC] Après transformation : 56,866 lignes
+2026-04-09 22:12:58,018 [INFO]     -> 5000/56866 lignes
+2026-04-09 22:12:58,107 [INFO]     -> 10000/56866 lignes
+2026-04-09 22:12:58,237 [INFO]     -> 15000/56866 lignes
+2026-04-09 22:12:58,380 [INFO]     -> 20000/56866 lignes
+2026-04-09 22:12:58,523 [INFO]     -> 25000/56866 lignes
+2026-04-09 22:12:58,664 [INFO]     -> 30000/56866 lignes
+2026-04-09 22:12:58,796 [INFO]     -> 35000/56866 lignes
+2026-04-09 22:12:58,933 [INFO]     -> 40000/56866 lignes
+2026-04-09 22:12:59,062 [INFO]     -> 45000/56866 lignes
+2026-04-09 22:12:59,197 [INFO]     -> 50000/56866 lignes
+2026-04-09 22:12:59,337 [INFO]     -> 55000/56866 lignes
+2026-04-09 22:12:59,383 [INFO]     -> 56866/56866 lignes
+2026-04-09 22:12:59,384 [INFO]   DETAIL_OCC : 56,866 lignes insérées
+2026-04-09 22:12:59,413 [INFO]   → Niveau 3 : AGG_OCC
+2026-04-09 22:13:00,126 [INFO]     -> 5000/48601 lignes
+2026-04-09 22:13:00,422 [INFO]     -> 10000/48601 lignes
+2026-04-09 22:13:00,866 [INFO]     -> 15000/48601 lignes
+2026-04-09 22:13:01,487 [INFO]     -> 20000/48601 lignes
+2026-04-09 22:13:01,943 [INFO]     -> 25000/48601 lignes
+2026-04-09 22:13:02,543 [INFO]     -> 30000/48601 lignes
+2026-04-09 22:13:03,197 [INFO]     -> 35000/48601 lignes
+2026-04-09 22:13:03,885 [INFO]     -> 40000/48601 lignes
+2026-04-09 22:13:04,515 [INFO]     -> 45000/48601 lignes
+2026-04-09 22:13:05,158 [INFO]     -> 48601/48601 lignes
+2026-04-09 22:13:05,161 [INFO]   AGG_OCC : 48,601 lignes MERGE
+2026-04-09 22:13:05,188 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:13:05,243 [INFO]     -> 1/1 lignes
+2026-04-09 22:13:05,243 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:13:05,569 [INFO]     -> 5000/40934 lignes
+2026-04-09 22:13:06,070 [INFO]     -> 10000/40934 lignes
+2026-04-09 22:13:06,555 [INFO]     -> 15000/40934 lignes
+2026-04-09 22:13:06,980 [INFO]     -> 20000/40934 lignes
+2026-04-09 22:13:07,469 [INFO]     -> 25000/40934 lignes
+2026-04-09 22:13:07,903 [INFO]     -> 30000/40934 lignes
+2026-04-09 22:13:08,326 [INFO]     -> 35000/40934 lignes
+2026-04-09 22:13:08,774 [INFO]     -> 40000/40934 lignes
+2026-04-09 22:13:08,876 [INFO]     -> 40934/40934 lignes
+2026-04-09 22:13:09,556 [INFO]   DIM_ABONNE  : 40,934 abonnés
+2026-04-09 22:13:09,593 [INFO]     -> 22/22 lignes
+2026-04-09 22:13:09,594 [INFO]   DIM_SERVICE : 85
+2026-04-09 22:13:09,604 [INFO]     -> 21/21 lignes
+2026-04-09 22:13:10,633 [INFO]     -> 5000/24747 lignes
+2026-04-09 22:13:11,620 [INFO]     -> 10000/24747 lignes
+2026-04-09 22:13:12,525 [INFO]     -> 15000/24747 lignes
+2026-04-09 22:13:13,363 [INFO]     -> 20000/24747 lignes
+2026-04-09 22:13:14,580 [INFO]     -> 24747/24747 lignes
+2026-04-09 22:13:14,584 [INFO]   FACT_REVENUS [OCC] : 24,747 lignes MERGE
+2026-04-09 22:13:14,601 [INFO]   [a79a045b-162a-4ec6-9723-30bec181cddf.csv] ✓ TERMINÉ — RAW:61,459 | DETAIL:56,866 | AGG:48,601 | FACT:24,747
+2026-04-09 22:13:14,614 [INFO]   Archivé : 20260409_221314_a79a045b-162a-4ec6-9723-30bec181cddf.csv
+2026-04-09 22:13:14,614 [INFO] Extraction : bde3aa88-c81c-47bd-ac0c-dd82dae4fb3e.csv
+2026-04-09 22:13:14,874 [INFO]   19,674 lignes lues — 65 colonnes
+2026-04-09 22:13:14,890 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:13:14,892 [INFO]   [bde3aa88-c81c-47bd-ac0c-dd82dae4fb3e.csv] type=MMG  lignes brutes=19,674
+2026-04-09 22:13:14,892 [INFO]   → Niveau 1 : RAW_MMG
+2026-04-09 22:13:15,004 [INFO]     -> 5000/19674 lignes
+2026-04-09 22:13:15,067 [INFO]     -> 10000/19674 lignes
+2026-04-09 22:13:15,212 [INFO]     -> 15000/19674 lignes
+2026-04-09 22:13:15,349 [INFO]     -> 19674/19674 lignes
+2026-04-09 22:13:15,351 [INFO]   RAW_MMG : 19,674 lignes insérées
+2026-04-09 22:13:15,355 [INFO]   → Niveau 2 : DETAIL_MMG
+2026-04-09 22:13:15,388 [INFO]   [MMG-1] Drop colonnes vides : 65 → 19 col
+2026-04-09 22:13:15,413 [INFO]   [MMG-3] Doublons supprimés : 0
+2026-04-09 22:13:15,653 [INFO]   [MMG-6] TEST_FLAG exclus : 1,175 lignes retirées
+2026-04-09 22:13:15,653 [INFO]   [MMG] Après transformation : 18,499 lignes
+2026-04-09 22:13:16,700 [INFO]     -> 5000/18499 lignes
+2026-04-09 22:13:16,735 [INFO]     -> 10000/18499 lignes
+2026-04-09 22:13:16,874 [INFO]     -> 15000/18499 lignes
+2026-04-09 22:13:16,974 [INFO]     -> 18499/18499 lignes
+2026-04-09 22:13:16,977 [INFO]   DETAIL_MMG : 18,499 lignes insérées
+2026-04-09 22:13:16,981 [INFO]   → Niveau 3 : AGG_MMG
+2026-04-09 22:13:17,356 [INFO]     -> 5000/17967 lignes
+2026-04-09 22:13:17,871 [INFO]     -> 10000/17967 lignes
+2026-04-09 22:13:18,309 [INFO]     -> 15000/17967 lignes
+2026-04-09 22:13:18,565 [INFO]     -> 17967/17967 lignes
+2026-04-09 22:13:18,567 [INFO]   AGG_MMG : 17,967 lignes MERGE
+2026-04-09 22:13:18,571 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:13:18,585 [INFO]     -> 1/1 lignes
+2026-04-09 22:13:18,586 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:13:18,702 [INFO]     -> 5000/14954 lignes
+2026-04-09 22:13:19,005 [INFO]     -> 10000/14954 lignes
+2026-04-09 22:13:19,279 [INFO]     -> 14954/14954 lignes
+2026-04-09 22:13:19,694 [INFO]   DIM_ABONNE  : 14,954 abonnés
+2026-04-09 22:13:19,727 [INFO]     -> 42/42 lignes
+2026-04-09 22:13:19,729 [INFO]   DIM_SERVICE : 85
+2026-04-09 22:13:20,039 [INFO]     -> 5000/17967 lignes
+2026-04-09 22:13:20,533 [INFO]     -> 10000/17967 lignes
+2026-04-09 22:13:20,810 [INFO]     -> 15000/17967 lignes
+2026-04-09 22:13:21,114 [INFO]     -> 17967/17967 lignes
+2026-04-09 22:13:21,120 [INFO]   FACT_REVENUS [MMG] : 17,967 lignes MERGE
+2026-04-09 22:13:21,134 [INFO]   [bde3aa88-c81c-47bd-ac0c-dd82dae4fb3e.csv] ✓ TERMINÉ — RAW:19,674 | DETAIL:18,499 | AGG:17,967 | FACT:17,967
+2026-04-09 22:13:21,137 [INFO]   Archivé : 20260409_221321_bde3aa88-c81c-47bd-ac0c-dd82dae4fb3e.csv
+2026-04-09 22:13:21,137 [INFO] Extraction : cf49ef94-c291-42cc-88ae-d6e33b81bcf2.csv
+2026-04-09 22:13:21,308 [INFO]   13,863 lignes lues — 65 colonnes
+2026-04-09 22:13:21,314 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:13:21,314 [INFO]   [cf49ef94-c291-42cc-88ae-d6e33b81bcf2.csv] type=MMG  lignes brutes=13,863
+2026-04-09 22:13:21,315 [INFO]   → Niveau 1 : RAW_MMG
+2026-04-09 22:13:21,388 [INFO]     -> 5000/13863 lignes
+2026-04-09 22:13:21,449 [INFO]     -> 10000/13863 lignes
+2026-04-09 22:13:21,549 [INFO]     -> 13863/13863 lignes
+2026-04-09 22:13:21,551 [INFO]   RAW_MMG : 13,863 lignes insérées
+2026-04-09 22:13:21,555 [INFO]   → Niveau 2 : DETAIL_MMG
+2026-04-09 22:13:21,582 [INFO]   [MMG-1] Drop colonnes vides : 65 → 19 col
+2026-04-09 22:13:21,603 [INFO]   [MMG-3] Doublons supprimés : 0
+2026-04-09 22:13:21,763 [INFO]   [MMG-6] TEST_FLAG exclus : 829 lignes retirées
+2026-04-09 22:13:21,763 [INFO]   [MMG] Après transformation : 13,034 lignes
+2026-04-09 22:13:22,499 [INFO]     -> 5000/13034 lignes
+2026-04-09 22:13:22,547 [INFO]     -> 10000/13034 lignes
+2026-04-09 22:13:22,639 [INFO]     -> 13034/13034 lignes
+2026-04-09 22:13:22,642 [INFO]   DETAIL_MMG : 13,034 lignes insérées
+2026-04-09 22:13:22,646 [INFO]   → Niveau 3 : AGG_MMG
+2026-04-09 22:13:22,902 [INFO]     -> 5000/12811 lignes
+2026-04-09 22:13:23,278 [INFO]     -> 10000/12811 lignes
+2026-04-09 22:13:23,486 [INFO]     -> 12811/12811 lignes
+2026-04-09 22:13:23,488 [INFO]   AGG_MMG : 12,811 lignes MERGE
+2026-04-09 22:13:23,492 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:13:23,520 [INFO]     -> 1/1 lignes
+2026-04-09 22:13:23,520 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:13:23,826 [INFO]     -> 5000/10800 lignes
+2026-04-09 22:13:24,147 [INFO]     -> 10000/10800 lignes
+2026-04-09 22:13:24,203 [INFO]     -> 10800/10800 lignes
+2026-04-09 22:13:24,341 [INFO]   DIM_ABONNE  : 10,800 abonnés
+2026-04-09 22:13:24,359 [INFO]     -> 41/41 lignes
+2026-04-09 22:13:24,361 [INFO]   DIM_SERVICE : 85
+2026-04-09 22:13:24,672 [INFO]     -> 5000/12723 lignes
+2026-04-09 22:13:24,916 [INFO]     -> 10000/12723 lignes
+2026-04-09 22:13:25,202 [INFO]     -> 12723/12723 lignes
+2026-04-09 22:13:25,206 [INFO]   FACT_REVENUS [MMG] : 12,723 lignes MERGE
+2026-04-09 22:13:25,210 [INFO]   [cf49ef94-c291-42cc-88ae-d6e33b81bcf2.csv] ✓ TERMINÉ — RAW:13,863 | DETAIL:13,034 | AGG:12,811 | FACT:12,723
+2026-04-09 22:13:25,213 [INFO]   Archivé : 20260409_221325_cf49ef94-c291-42cc-88ae-d6e33b81bcf2.csv
+2026-04-09 22:13:25,213 [INFO] Extraction : e9129c35-7609-4f09-8c44-2e18a175618b.csv
+2026-04-09 22:13:25,287 [INFO]   5,040 lignes lues — 65 colonnes
+2026-04-09 22:13:25,291 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:13:25,291 [INFO]   [e9129c35-7609-4f09-8c44-2e18a175618b.csv] type=MMG  lignes brutes=5,040
+2026-04-09 22:13:25,292 [INFO]   → Niveau 1 : RAW_MMG
+2026-04-09 22:13:25,351 [INFO]     -> 5000/5040 lignes
+2026-04-09 22:13:25,355 [INFO]     -> 5040/5040 lignes
+2026-04-09 22:13:25,356 [INFO]   RAW_MMG : 5,040 lignes insérées
+2026-04-09 22:13:25,358 [INFO]   → Niveau 2 : DETAIL_MMG
+2026-04-09 22:13:25,366 [INFO]   [MMG-1] Drop colonnes vides : 65 → 19 col
+2026-04-09 22:13:25,378 [INFO]   [MMG-3] Doublons supprimés : 0
+2026-04-09 22:13:25,433 [INFO]   [MMG-6] TEST_FLAG exclus : 321 lignes retirées
+2026-04-09 22:13:25,434 [INFO]   [MMG] Après transformation : 4,719 lignes
+2026-04-09 22:13:25,777 [INFO]     -> 4719/4719 lignes
+2026-04-09 22:13:25,779 [INFO]   DETAIL_MMG : 4,719 lignes insérées
+2026-04-09 22:13:25,781 [INFO]   → Niveau 3 : AGG_MMG
+2026-04-09 22:13:26,004 [INFO]     -> 4674/4674 lignes
+2026-04-09 22:13:26,007 [INFO]   AGG_MMG : 4,674 lignes MERGE
+2026-04-09 22:13:26,010 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:13:26,033 [INFO]     -> 1/1 lignes
+2026-04-09 22:13:26,033 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:13:26,265 [INFO]     -> 4152/4152 lignes
+2026-04-09 22:13:26,328 [INFO]   DIM_ABONNE  : 4,152 abonnés
+2026-04-09 22:13:26,357 [INFO]     -> 37/37 lignes
+2026-04-09 22:13:26,358 [INFO]   DIM_SERVICE : 85
+2026-04-09 22:13:26,556 [INFO]     -> 4674/4674 lignes
+2026-04-09 22:13:26,562 [INFO]   FACT_REVENUS [MMG] : 4,674 lignes MERGE
+2026-04-09 22:13:26,564 [INFO]   [e9129c35-7609-4f09-8c44-2e18a175618b.csv] ✓ TERMINÉ — RAW:5,040 | DETAIL:4,719 | AGG:4,674 | FACT:4,674
+2026-04-09 22:13:26,566 [INFO]   Archivé : 20260409_221326_e9129c35-7609-4f09-8c44-2e18a175618b.csv
+2026-04-09 22:13:26,567 [INFO] Extraction : f1b995b4-0cba-4532-a533-cc5764366bb6.csv
+2026-04-09 22:13:26,589 [INFO]   16 lignes lues — 65 colonnes
+2026-04-09 22:13:26,592 [INFO] 
+──────────────────────────────────────────────────
+2026-04-09 22:13:26,592 [INFO]   [f1b995b4-0cba-4532-a533-cc5764366bb6.csv] type=MMG  lignes brutes=16
+2026-04-09 22:13:26,593 [INFO]   → Niveau 1 : RAW_MMG
+2026-04-09 22:13:26,612 [INFO]     -> 16/16 lignes
+2026-04-09 22:13:26,612 [INFO]   RAW_MMG : 16 lignes insérées
+2026-04-09 22:13:26,615 [INFO]   → Niveau 2 : DETAIL_MMG
+2026-04-09 22:13:26,617 [INFO]   [MMG-1] Drop colonnes vides : 65 → 18 col
+2026-04-09 22:13:26,624 [INFO]   [MMG-3] Doublons supprimés : 0
+2026-04-09 22:13:26,628 [INFO]   [MMG] Après transformation : 16 lignes
+2026-04-09 22:13:26,646 [INFO]     -> 16/16 lignes
+2026-04-09 22:13:26,647 [INFO]   DETAIL_MMG : 16 lignes insérées
+2026-04-09 22:13:26,649 [INFO]   → Niveau 3 : AGG_MMG
+2026-04-09 22:13:26,673 [INFO]     -> 16/16 lignes
+2026-04-09 22:13:26,673 [INFO]   AGG_MMG : 16 lignes MERGE
+2026-04-09 22:13:26,675 [INFO]   → Niveau 4 : Data Warehouse
+2026-04-09 22:13:26,677 [INFO]     -> 1/1 lignes
+2026-04-09 22:13:26,677 [INFO]   DIM_TEMPS : 1 entrées
+2026-04-09 22:13:26,682 [INFO]     -> 16/16 lignes
+2026-04-09 22:13:26,683 [INFO]   DIM_ABONNE  : 16 abonnés
+2026-04-09 22:13:26,687 [INFO]     -> 4/4 lignes
+2026-04-09 22:13:26,688 [INFO]   DIM_SERVICE : 85
+2026-04-09 22:13:26,697 [INFO]     -> 16/16 lignes
+2026-04-09 22:13:26,697 [INFO]   FACT_REVENUS [MMG] : 16 lignes MERGE
+2026-04-09 22:13:26,699 [INFO]   [f1b995b4-0cba-4532-a533-cc5764366bb6.csv] ✓ TERMINÉ — RAW:16 | DETAIL:16 | AGG:16 | FACT:16
+2026-04-09 22:13:26,700 [INFO]   Archivé : 20260409_221326_f1b995b4-0cba-4532-a533-cc5764366bb6.csv
+2026-04-09 22:13:26,700 [INFO] =================================================================
+2026-04-09 22:13:26,700 [INFO] STATS FINALES
+2026-04-09 22:13:26,710 [INFO]   DW_TELECOM.RAW_MMG                            :    120,835
+2026-04-09 22:13:26,779 [INFO]   DW_TELECOM.RAW_OCC                            :    590,572
+2026-04-09 22:13:26,792 [INFO]   DW_TELECOM.DETAIL_MMG                         :    113,539
+2026-04-09 22:13:26,889 [INFO]   DW_TELECOM.DETAIL_OCC                         :    541,104
+2026-04-09 22:13:26,895 [INFO]   DW_TELECOM.AGG_MMG                            :     35,380
+2026-04-09 22:13:26,944 [INFO]   DW_TELECOM.AGG_OCC                            :    281,668
+2026-04-09 22:13:26,975 [INFO]   DW_TELECOM.FACT_REVENUS                       :    197,038
+2026-04-09 22:13:27,025 [INFO]   DW_TELECOM.DIM_ABONNE                         :    261,660
+2026-04-09 22:13:27,026 [INFO]   DW_TELECOM.DIM_TEMPS                          :          2
+2026-04-09 22:13:27,027 [INFO]   DW_TELECOM.DIM_SERVICE                        :        134
+2026-04-09 22:13:27,047 [INFO] =================================================================
